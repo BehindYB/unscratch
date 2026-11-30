@@ -9343,10 +9343,6 @@ window.UNSCRATCH_WINS = [
     "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-2milioni-di-euro-a-montemarciano-con-giochi-di-natale-super"
   },
   {
-    "slug": "2Milioni Di Euro A Ventimiglia Con New Bonus Tutto Per Tutto",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-2milioni-di-euro-a-ventimiglia-con-new-bonus-tutto-per-tutto"
-  },
-  {
     "slug": "500Mila Euro A Arezzo Con Doppia Sfida Classic",
     "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-arezzo-con-doppia-sfida-classic"
   },
@@ -9359,11 +9355,7 @@ window.UNSCRATCH_WINS = [
     "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-racale-con-20X-NEW"
   },
   {
-    "slug": "500Mila Euro A San Mauro Torinese Con Miliardario New",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-san-mauro-torinese-con-miliardario-new"
-  },
-  {
-    "slug": "500Mila Euro A Vercelli Con Numerissimi",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-vercelli-con-numerissimi"
+    "slug": "500Mila Euro A Santa Lucia Di Piave Con Miliadario New",
+    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-santa-lucia-di-piave-con-miliadario-new"
   }
 ];
