@@ -2229,6 +2229,120 @@ window.UNSCRATCH_DATA = [
     ]
   },
   {
+    "id": "2027",
+    "name": "2027",
+    "price": 3.0,
+    "url": "https://www.adm.gov.it/portale/web/guest/-/2027",
+    "source": "ADM",
+    "lotto": 12960000,
+    "max_prize": 200000.0,
+    "max_prize_net": 160100.0,
+    "max_prize_one_in": 6480000.0,
+    "rtp_gross": 66.55,
+    "rtp_net": 66.32,
+    "ev_gross": 2.0,
+    "ev_net": 1.99,
+    "expected_loss_net": 1.01,
+    "prob_any_one_in": 3.26,
+    "prob_gain_one_in": 6.46,
+    "prob_even_one_in": 6.58,
+    "pct_loss": 69.33,
+    "pct_even": 15.2,
+    "pct_gain": 15.47,
+    "tiers": [
+      {
+        "prize": 200000.0,
+        "net_prize": 160100.0,
+        "tax": 39900.0,
+        "winners": 2,
+        "one_in": 6480000.0,
+        "pct": 1.5e-05,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 10000.0,
+        "net_prize": 8100.0,
+        "tax": 1900.0,
+        "winners": 4,
+        "one_in": 3240000.0,
+        "pct": 3.1e-05,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 1000.0,
+        "net_prize": 900.0,
+        "tax": 100.0,
+        "winners": 30,
+        "one_in": 432000.0,
+        "pct": 0.000231,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 500.0,
+        "net_prize": 500.0,
+        "tax": 0.0,
+        "winners": 70,
+        "one_in": 185142.86,
+        "pct": 0.00054,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 100.0,
+        "net_prize": 100.0,
+        "tax": 0.0,
+        "winners": 1620,
+        "one_in": 8000.0,
+        "pct": 0.0125,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 50.0,
+        "net_prize": 50.0,
+        "tax": 0.0,
+        "winners": 33480,
+        "one_in": 387.1,
+        "pct": 0.258333,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 20.0,
+        "net_prize": 20.0,
+        "tax": 0.0,
+        "winners": 311040,
+        "one_in": 41.67,
+        "pct": 2.4,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 10.0,
+        "net_prize": 10.0,
+        "tax": 0.0,
+        "winners": 622080,
+        "one_in": 20.83,
+        "pct": 4.8,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 5.0,
+        "net_prize": 5.0,
+        "tax": 0.0,
+        "winners": 1036800,
+        "one_in": 12.5,
+        "pct": 8.0,
+        "excluded_by_law": false
+      },
+      {
+        "prize": 3.0,
+        "net_prize": 3.0,
+        "tax": 0.0,
+        "winners": 1969920,
+        "one_in": 6.58,
+        "pct": 15.2,
+        "excluded_by_law": true
+      }
+    ]
+  },
+  {
     "id": "crucijolly",
     "name": "Crucijolly",
     "price": 3.0,
@@ -9335,24 +9449,24 @@ window.UNSCRATCH_DATA = [
 ];
 window.UNSCRATCH_WINS = [
   {
-    "slug": "11 Nov 2026 A Gallarate Con Il Tutista Per Sempre",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-11-nov-2026-a-gallarate-con-il-tutista-per-sempre"
-  },
-  {
-    "slug": "2Milioni Di Euro A Montemarciano Con Giochi Di Natale Super",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-2milioni-di-euro-a-montemarciano-con-giochi-di-natale-super"
-  },
-  {
     "slug": "500Mila Euro A Arezzo Con Doppia Sfida Classic",
     "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-arezzo-con-doppia-sfida-classic"
   },
   {
-    "slug": "500Mila Euro A Corato Con New Tutto Per Tutto",
-    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-corato-con-new-tutto-per-tutto"
+    "slug": "500Mila Euro A Civitella Roveto Con Miliadario New",
+    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-civitella-roveto-con-miliadario-new"
+  },
+  {
+    "slug": "500Mila Euro A Prato Con Miliadario New",
+    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-prato-con-miliadario-new"
   },
   {
     "slug": "500Mila Euro A Racale Con 20X New",
     "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-racale-con-20X-NEW"
+  },
+  {
+    "slug": "500Mila Euro A Roma Con Giochi Di Natale",
+    "url": "https://www.grattaevinci.com/news/vincita-gratta-e-vinci-500mila-euro-a-roma-con-giochi-di-natale"
   },
   {
     "slug": "500Mila Euro A Santa Lucia Di Piave Con Miliadario New",
